@@ -2,7 +2,7 @@ import axios from "axios";
 
 
 const request = axios.create({
-    baseURL: process.env.REACT_APP_API_BASE_URL || 'http://192.168.31.140:8888',
+    baseURL: process.env.REACT_APP_API_BASE_URL || 'http://192.168.8.118:8888',
     timeout: 5000,
     headers: { 'Content-Type': 'application/json' },
 });

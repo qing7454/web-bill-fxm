@@ -51,6 +51,11 @@ module.exports = {
       '^.+\\.(js|jsx|ts|tsx)$': 'babel-jest'
     },
     
+    // 转换 node_modules 中的 ES 模块
+    transformIgnorePatterns: [
+      'node_modules/(?!(axios)/)'
+    ],
+    
     // 忽略的目录
     testPathIgnorePatterns: ['/node_modules/', '/dist/'],
     
