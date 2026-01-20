@@ -1,0 +1,38 @@
+.month-bill {
+    --fontSize: 16px;
+    padding: 0 10px;
+
+    .weight {
+        font-weight: bold;
+    }
+
+    .title {
+        text-align: center;
+        font-size: 16px;
+        margin: 10px;
+    }
+
+    .top {
+        height: 150px;
+        background: linear-gradient(rgb(255, 189, 67), rgb(252, 217, 174));
+        border-radius: 10px;
+        padding: 0 30px;
+        font-size: var(--fontSize);
+
+
+        .date {
+            display: flex;
+            gap: 5px;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .detail {
+            display: flex;
+            gap: 3rem;
+        }
+    }
+    .daily-bill{
+        font-size: var(--fontSize);
+    }
+}
