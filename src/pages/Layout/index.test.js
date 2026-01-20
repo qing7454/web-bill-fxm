@@ -50,15 +50,26 @@ describe('Layout 组件测试', () => {
 
   describe('组件渲染', () => {
     test('应该正确渲染 Layout 组件', () => {
-      render(<Layout />);
-
+      console.log('🧪 开始测试 Layout 组件渲染');
+      
+      const { container, debug } = render(<Layout />);
+      
+      console.log('📦 容器元素:', container.querySelector('.layout'));
+      
       // 验证主容器存在
-      const container = document.querySelector('.container');
-      expect(container).toBeInTheDocument();
+      const containerDiv = document.querySelector('.container');
+      console.log('✅ 找到 container:', containerDiv !== null);
+      expect(containerDiv).toBeInTheDocument();
 
       // 验证底部导航存在
       const footer = document.querySelector('.footer');
+      console.log('✅ 找到 footer:', footer !== null);
       expect(footer).toBeInTheDocument();
+      
+      // 打印整个 DOM 结构（可选，用于调试）
+      // debug();
+      
+      console.log('✨ Layout 组件渲染测试完成');
     });
 
     test('应该渲染 Outlet 组件', () => {
